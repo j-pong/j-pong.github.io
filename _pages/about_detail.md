@@ -29,8 +29,23 @@ nav_order: 2
 
 ## Academic Service
 
+### Area Chair
+
 - **Area Chair**, International Conference on Learning Representations (ICLR), 2027
 - **Area Chair**, International Conference on Machine Learning (ICML), 2027
+
+### Conference Reviewer and Program Committee
+
+- **Program Committee**, AAAI Conference on Artificial Intelligence (AAAI), 2027
+- **Reviewer**, International Conference on Learning Representations (ICLR), 2026
+- **Reviewer**, International Conference on Machine Learning (ICML), 2025, 2026
+- **Reviewer**, Conference on Neural Information Processing Systems (NeurIPS), 2025, 2026
+- **Reviewer**, ACL Rolling Review (ARR), 2026 (May and October cycles)
+
+### Journal Reviewer
+
+- IEEE Transactions on Audio, Speech and Language Processing (TASLP), 2025, 2026
+- Computerized Medical Imaging and Graphics, 2026
 
 <div class="contact">
   <p><strong>Email</strong>: <a href="mailto:ljh93ljh@hufs.ac.kr">ljh93ljh@hufs.ac.kr</a></p>
