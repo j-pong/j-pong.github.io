@@ -37,7 +37,7 @@ nav_order: 2
 ### Conference Reviewer and Program Committee
 
 - **Program Committee**, AAAI Conference on Artificial Intelligence (AAAI), 2027
-- **Reviewer**, International Conference on Learning Representations (ICLR), 2026
+- **Reviewer**, International Conference on Learning Representations (ICLR), 2025, 2026
 - **Reviewer**, International Conference on Machine Learning (ICML), 2025, 2026
 - **Reviewer**, Conference on Neural Information Processing Systems (NeurIPS), 2025, 2026
 - **Reviewer**, ACL Rolling Review (ARR), 2026 (May and October cycles)
