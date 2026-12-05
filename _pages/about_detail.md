@@ -34,12 +34,14 @@ nav_order: 2
 
 **Full-Cycle Generative AI Talent Development: Safe and Accessible AI and Content Generation Technologies for Interactive Educational Platforms**<br>
 Generative AI Leading Talent Development Program &middot; Elice Group consortium<br>
-2025&ndash;Present<br>
+Project period: July 1, 2025&ndash;December 31, 2028<br>
+Total consortium budget: KRW 7.3487 billion (including institutional contributions)<br>
 Research focus: Voice interfaces and real-time learning for human-machine interactive generative AI.
 
 **AI as a Digital Companion Based on Psychological Theories: Focusing on Regulatory Focus Theory, Mirroring Theory, and Emotional Contagion Theory**<br>
 Global Humanities and Social Sciences Convergence Research Program (Research Group Track)<br>
-2025&ndash;Present<br>
+Project period: June 1, 2025&ndash;May 31, 2028<br>
+Total project budget: KRW 450 million (direct costs)<br>
 Research focus: Speech-based emotion recognition and synthesis, and real-time learning for personalized AI companions.
 
 ## Administrative Service
