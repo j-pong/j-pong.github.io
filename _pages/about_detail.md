@@ -27,6 +27,12 @@ nav_order: 2
   </p>
 </div>
 
+## Administrative Service
+
+**Head, Division of Language &amp; AI**<br>
+Hankuk University of Foreign Studies<br>
+September 2024&ndash;Present
+
 ## Academic Service
 
 ### Area Chair
