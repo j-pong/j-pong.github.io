@@ -17,6 +17,9 @@ nav_order: 2
     Korea, in 2024. During his graduate studies, he conducted research in the
     <a href="http://asmllab.hanyang.ac.kr/">ASML Lab</a> at Hanyang University
     under the supervision of Professor Joon-Hyuk Chang.
+    During this time, he served as the technical lead for the development of
+    <a href="https://www.dhnews.co.kr/news/view/179516598839864">Pluto</a>,
+    an AI voice-assistant speaker developed in-house at Hanyang University.
     He is currently an Assistant Professor in the Division of
     Language &amp; AI at Hankuk University of Foreign Studies, Seoul, South Korea.
     His research interests include <strong>signal processing and machine learning</strong>
@@ -29,7 +32,7 @@ nav_order: 2
 
 ## Administrative Service
 
-**Head, Division of Language &amp; AI**<br>
+**Dean, Division of Language &amp; AI**<br>
 Hankuk University of Foreign Studies<br>
 September 2024&ndash;Present
 
