@@ -36,6 +36,10 @@ nav_order: 2
 Hankuk University of Foreign Studies<br>
 September 2024&ndash;Present
 
+**Project Lead, AI Server Infrastructure Development**<br>
+College of AI Convergence, Hankuk University of Foreign Studies<br>
+Project budget: KRW 1 billion &middot; 2024&ndash;2025
+
 ## Academic Service
 
 ### Area Chair
