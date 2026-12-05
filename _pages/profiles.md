@@ -13,3 +13,4 @@ nav_order: 4
 
 - Jae-Won Choi
 - Jina Kang
+- Ji-Young Lee

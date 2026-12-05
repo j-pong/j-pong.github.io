@@ -30,6 +30,18 @@ nav_order: 2
   </p>
 </div>
 
+## Current Research Projects
+
+**Full-Cycle Generative AI Talent Development: Safe and Accessible AI and Content Generation Technologies for Interactive Educational Platforms**<br>
+Generative AI Leading Talent Development Program &middot; Elice Group consortium<br>
+2025&ndash;Present<br>
+Research focus: Voice interfaces and real-time learning for human-machine interactive generative AI.
+
+**AI as a Digital Companion Based on Psychological Theories: Focusing on Regulatory Focus Theory, Mirroring Theory, and Emotional Contagion Theory**<br>
+Global Humanities and Social Sciences Convergence Research Program (Research Group Track)<br>
+2025&ndash;Present<br>
+Research focus: Speech-based emotion recognition and synthesis, and real-time learning for personalized AI companions.
+
 ## Administrative Service
 
 **Dean, Division of Language &amp; AI**<br>
